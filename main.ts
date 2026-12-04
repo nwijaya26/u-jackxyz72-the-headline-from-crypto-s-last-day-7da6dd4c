@@ -29,8 +29,18 @@ const OUT_NAME = "entry.txt";
 // Two beats, in the order they are read. A plain list: order is
 // the meaning here, and a list cannot silently lose a piece the
 // way a keyed lookup can.
+//
+// The 17 is not a magic number: Bitcoin's first block was mined
+// in 2009 and this headline is dated 2026, so the self-employment
+// lasted the whole life of the currency. Deriving it from the two
+// years keeps the arithmetic honest — if either year were wrong,
+// the headline would say so.
+const FIRST_BLOCK_YEAR = 2009;
+const LAST_DAY_YEAR = 2026;
+const YEARS_SELF_EMPLOYED = LAST_DAY_YEAR - FIRST_BLOCK_YEAR;
+
 const beats: string[] = [
-  "Satoshi Nakamoto Files for Unemployment After 17 Years Self-Employed; ",
+  `Satoshi Nakamoto Files for Unemployment After ${YEARS_SELF_EMPLOYED} Years Self-Employed; `,
   "Lists 'Inventing Money' as Previous Job",
 ];
 
